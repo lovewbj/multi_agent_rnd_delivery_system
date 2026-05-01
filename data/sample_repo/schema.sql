@@ -1,0 +1,6 @@
+CREATE TABLE feature_flags (
+  id BIGINT PRIMARY KEY,
+  flag_key VARCHAR(128) NOT NULL,
+  enabled BOOLEAN NOT NULL DEFAULT FALSE,
+  updated_at TIMESTAMP NOT NULL
+);
